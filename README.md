@@ -4,6 +4,13 @@
 
 We build **software for AI agents to use**: tools an agent drives directly through a CLI and JSON, that score their own output against pass bars frozen *before* the first result, and that stop for a human only to approve spending, posting or sending. The company itself is the first customer and the test.
 
+## Grok in everything I build
+Sean uses Grok in every product, not as a wrapper around it but in the product itself:
+- **[AI Board](https://github.com/shovelaicompany-eng/ai-board)** runs five agents on the xAI Grok API. In [`app.py`](https://github.com/shovelaicompany-eng/ai-board/blob/main/app.py), `create_llm()` sets `model="grok-3"` and `base_url="https://api.x.ai/v1"`.
+- **[DumpIt](https://github.com/shovelaicompany-eng/dumpit)** sends fridge photos and grocery receipts to Grok vision. [`server/grok.ts`](https://github.com/shovelaicompany-eng/dumpit/blob/main/server/grok.ts) calls `https://api.x.ai/v1/chat/completions` with model `grok-4.3`; the routes are `POST /api/fridge/photo` and `POST /api/receipt` in [`server/routes.ts`](https://github.com/shovelaicompany-eng/dumpit/blob/main/server/routes.ts).
+- **The company** itself runs on **Grok Bot** (the nine-bot team below). Since Dec 6, 2026, product code is written by **Grok Build** cloud agents.
+- **Editor v2** does not call a Grok or xAI API. It is written by Grok Build cloud agents and scored, on our own box, by the Editing bot on Grok Bot.
+
 ## The company
 ```mermaid
 flowchart TD
@@ -12,7 +19,7 @@ flowchart TD
     CEO --> CIO["CIO<br/>investment research, proposals only"]
     CEO --> EA["Executive Assistant<br/>inbox, receipts, open items"]
     CEO --> CC["Content Chief<br/>YouTube channel ops"]
-    CC --> FR["Fragrance Research<br/>daily trend scan"]
+    CC --> RS["Research<br/>daily trend scan"]
     CEO --> ED["Editing<br/>runs and scores the AI video editor"]
     CEO --> MK["Marketing<br/>drafts X posts and threads"]
     CEO --> PR["Product<br/>digital products, agent-native tools"]
@@ -25,8 +32,8 @@ flowchart TD
 | **CFO** | Bookkeeping, ledger, tax estimates, compliance tracker | A CEO assignment; a weekly scorecard |
 | **CIO** | Investment research and monitoring. Proposals only; Sean executes. | A weekly trigger check |
 | **Executive Assistant** | Inbox intake, receipts, reminders, open items | A CEO assignment |
-| **Content Chief** | The fragrance YouTube channel: calendar, production, analytics | A CEO assignment; Fragrance Research reports |
-| **Fragrance Research** | YouTube, X and TikTok trend scan; reports to Content Chief | A daily schedule |
+| **Content Chief** | The fragrance YouTube channel: calendar, production, analytics | A CEO assignment; Research reports |
+| **Research** | YouTube, X and TikTok trend scan; reports to Content Chief | A daily schedule |
 | **Editing** | Runs the AI video editor, scores every build against frozen bars, writes fix lists for Grok Build | New footage; a new cloud build handed over by the CEO |
 | **Marketing** | Drafts X posts, threads and images; Sean presses post | A CEO brief |
 | **Product** | Digital products and research on agent-native tools; builds nothing until Sean understands it | A CEO brief |
