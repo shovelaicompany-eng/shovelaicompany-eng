@@ -9,7 +9,7 @@ ShovelAI LLC is a public test of two questions: can one person run a real compan
 - **AI Board (Feb 2026):** an LLC with nothing to sell yet and no staff, so he built a five-agent AI boardroom on the Grok API to help run it. [Origin story](https://github.com/shovelaicompany-eng/ai-board).
 - **The bot team (today):** the same idea grown up, on Grok Bot with real tools, because one person cannot staff research, finance, marketing, editing and product.
 - **Editor v2:** the owner makes a fragrance YouTube channel and editing is the bottleneck, so the editor is built for an agent to run overnight.
-- **DumpIt:** the brief describes the 6pm fridge spiral and decision fatigue of ADHD, and why existing tools fail those users.
+- **DumpIt's digital fridge:** the brief describes the 6pm fridge spiral and decision fatigue of ADHD, and why existing tools fail those users. Sean may spin the fridge out as a standalone app.
 - **Bookkeeping workbook:** built "after fee-netting got messy in my own" books ([post](https://x.com/MrSeanODell/status/2127224510868856948)).
 
 ## How we run
@@ -22,7 +22,7 @@ ShovelAI LLC is a public test of two questions: can one person run a real compan
 
 ## What's here
 - **[ai-board](https://github.com/shovelaicompany-eng/ai-board)** (start here): the origin story. A five-agent AI boardroom (CEO, CTO, CMO, CFO, CLO) on the xAI Grok API, built Feb 2026, six months before Grok Bot's beta. Dates and an honest account of what the code does.
-- **[dumpit](https://github.com/shovelaicompany-eng/dumpit)**: a voice-first mobile app for adults with ADHD (talk for 30 seconds, get 3 tiny tasks and a meal from what is in your fridge), built on the Grok API with text and vision. Unfinished and honestly documented; built for the 6pm "what do I even do now" problem.
+- **[dumpit](https://github.com/shovelaicompany-eng/dumpit)**: a digital fridge for people too tired to decide what to cook. Photograph your fridge or scan a receipt (Grok vision), and it builds an inventory and suggests meals matched to your energy that day. Fridge photo ID, receipt scan, inventory-aware meal ideas and energy adaptation are built; step-by-step cooking mode is still in design. Never deployed, honestly documented.
 - **[agent-native-software](https://github.com/shovelaicompany-eng/agent-native-software)**: the thesis, 14 design rules, honest scorecard and the `ed` CLI contract.
 - **Proof page:** https://shovelaicompany-eng.github.io/agent-native/
 
