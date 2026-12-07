@@ -13,7 +13,7 @@ ShovelAI LLC is a public test of two questions: can one person run a real compan
 
 ## How we run
 - **Grok Bot**: a CEO bot and eight specialist bots (research, finance, marketing, editing, product, content, executive assistant). The owner approves every post, send and spend.
-- **Grok Build**: every line of real product code is written by Grok Build cloud agents in a private repo. Work is split into independent tasks, each with its own pass/fail test and merge order.
+- **Grok Build**: since Dec 6, 2026 all product code is written by Grok Build cloud agents in a private repo (the Dec 5 editor MVP that proved the CLI was built on the box by the Editing bot, before that rule). Work is split into independent tasks, each with its own pass/fail test and merge order.
 - Whole stack: Grok. On an Ultra plan since Dec 6, 2026.
 
 ## What we're building
