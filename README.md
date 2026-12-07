@@ -50,7 +50,7 @@ One real chain from this morning, from Sean's order to new code:
 6. Caption build `3c83cfd` is scored on the box: **17 of 20 rows pass** (cue onset p95 52.3 ms against an 80 ms bar), 3 still fail (one edge 858 ms off, 2.93% word errors against a 2.0% bar, 9 of 12 brand names exact). Fix list sent.
 7. **7:46 AM** three new builds land: `93ec7e8` (detector), `1edc63b` (captions), `3f6e46e` (audio). **7:50 to 7:51 AM** Editing verifies each checksum and freezes each one, bars unchanged, *before* any run. Held-out submissions used so far: 0 of 3.
 
-The cloud agent says `93ec7e8` gives 7.92 cuts per minute with no cut inside a word. *That is cloud-reported and not yet verified;* we publish the box score whichever way it goes. Sean's part in the whole chain: two sentences.
+Scored on our box (dev clips only): `93ec7e8` (detector) **FAIL**, 7 of 16 bars, deterministic over 3 runs, 7.72 cuts/min, 10 clipped words (bar 0). `1edc63b` (captions) **FAIL**, 17 of 20 rows, onset p95 52.3 ms, WER 2.93% against a 2.0% bar; output identical to `3c83cfd`. `3f6e46e` (audio) **FAIL**: every floor row passes except the clean-speech WER change, +2.78 pp against a +0.5 pp bar. The cloud agent's claims for `93ec7e8` (7.92 cuts/min, no cut inside a word) and for audio (2.35% WER and 176.9 ms) did not reproduce. Held-out submissions used: 0 of 3. Sean's part in the whole chain: two sentences.
 
 ## Why we build what we build
 **Everything we build, we build out of necessity**: each project exists because the owner needed it in his own business.
